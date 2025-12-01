@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>La Esquina Parrilla | Demo Landing</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page">
+    <div class="container">
+      <header class="header">
+        <div class="logo">La Esquina Parrilla</div>
+        <div class="badge">Demo de Landing · ÉtherCode</div>
+      </header>
+
+      <section class="hero">
+        <div class="hero-text">
+          <h1>Parrilla artesanal todos los días</h1>
+          <p>Carne a las brasas, porciones abundantes y ambiente cálido en pleno San Salvador de Jujuy. Reservá tu mesa en segundos o hacé tu pedido por WhatsApp.</p>
+          <div class="btns">
+            <a class="btn btn-primary" href="#reservas">Reservar ahora</a>
+            <a class="btn btn-outline" href="#platos">Ver menú</a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img src="https://images.unsplash.com/photo-1559050019-6b509a68e480?auto=format&fit=crop&w=1200&q=80" alt="Asado a la parrilla" />
+          <p>Foto del salón y los platos principales.</p>
+        </div>
+      </section>
+
+      <section class="section" id="platos">
+        <h2>Platos destacados</h2>
+        <div class="grid">
+          <div class="card">
+            <h3>Bife de chorizo 450g</h3>
+            <p>Corte seleccionado, cocción a punto y guarnición a elección.</p>
+          </div>
+          <div class="card">
+            <h3>Milanesa napolitana XL</h3>
+            <p>Ideal para compartir, salsa de la casa y queso gratinado.</p>
+          </div>
+          <div class="card">
+            <h3>Empanadas jujeñas</h3>
+            <p>Receta tradicional, masa casera y horno de barro.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="reservas">
+        <h2>Reservas</h2>
+        <p class="lead">Completá tus datos y reservá tu mesa. Confirmamos por WhatsApp.</p>
+        <form class="booking-form" data-negocio="La Esquina Parrilla">
+          <div class="form-control">
+            <label for="nombre-parrilla">Nombre</label>
+            <input id="nombre-parrilla" name="nombre" type="text" placeholder="Tu nombre" />
+          </div>
+          <div class="form-control">
+            <label for="telefono-parrilla">Teléfono</label>
+            <input id="telefono-parrilla" name="telefono" type="text" placeholder="Ej: 388 555 0000" />
+          </div>
+          <div class="form-control">
+            <label for="fecha-parrilla">Fecha</label>
+            <input id="fecha-parrilla" name="fecha" type="date" />
+          </div>
+          <div class="form-control">
+            <label for="hora-parrilla">Hora</label>
+            <input id="hora-parrilla" name="hora" type="time" />
+          </div>
+          <div class="form-control">
+            <label for="personas-parrilla">Cantidad de personas</label>
+            <select id="personas-parrilla" name="personas">
+              <option value="1">1</option>
+              <option value="2">2</option>
+              <option value="3">3</option>
+              <option value="4">4</option>
+              <option value="5">5</option>
+              <option value="6">6</option>
+              <option value="7">7</option>
+              <option value="8">8</option>
+            </select>
+          </div>
+          <div class="form-control" style="grid-column: 1 / -1;">
+            <label for="mensaje-parrilla">Mensaje</label>
+            <textarea id="mensaje-parrilla" name="mensaje" placeholder="Ej: Prefiero mesa cerca de la ventana"></textarea>
+          </div>
+          <div class="form-actions">
+            <button class="btn btn-primary" type="submit">Reservar mesa</button>
+            <button class="btn btn-outline" type="button" onclick="abrirPago()">Pagar reserva ahora</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="section">
+        <h2>Ubicación y horarios</h2>
+        <p class="lead">San Salvador de Jujuy, zona céntrica. Estacionamiento cercano y fácil acceso.</p>
+        <div class="badge-row">
+          <span class="chip">Abierto de 12 a 15 y de 20 a 00</span>
+          <span class="chip">Reservas para grupos</span>
+          <span class="chip">Opción vegetariana</span>
+        </div>
+      </section>
+
+      <footer class="footer">Este fin de semana se llena rápido, asegurá tu mesa y llegá directo a disfrutar.</footer>
+    </div>
+  </div>
+
+  <div class="payment-modal">
+    <div class="payment-modal-content">
+      <div class="spinner"></div>
+      <div class="success-icon" style="display:none;">✔</div>
+      <p class="payment-text">Procesando pago…</p>
+      <button class="btn btn-outline" type="button" onclick="cerrarPago()">Cerrar</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
