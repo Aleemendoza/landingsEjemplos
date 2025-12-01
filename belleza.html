@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Studio Belén · Nails & Beauty | Demo Landing</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page">
+    <div class="container">
+      <header class="header">
+        <div class="logo">Studio Belén</div>
+        <div class="badge">Demo de Landing · ÉtherCode</div>
+      </header>
+
+      <section class="hero">
+        <div class="hero-text">
+          <h1>Uñas perfectas, diseño profesional</h1>
+          <p>Manicura, soft gel y kapping con detalles que marcan la diferencia. Un espacio pensado para que salgas con manos impecables y tiempo bien aprovechado.</p>
+          <div class="btns">
+            <a class="btn btn-primary" href="#reservas">Agendar turno</a>
+            <a class="btn btn-outline" href="#servicios">Ver servicios</a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=1200&q=80" alt="Nail art" />
+          <p>Diseños actuales, espacio cómodo y protocolos de higiene.</p>
+        </div>
+      </section>
+
+      <section class="section" id="servicios">
+        <h2>Servicios destacados</h2>
+        <div class="grid">
+          <div class="card">
+            <h3>Manicura express</h3>
+            <p>Ideal para mantener tus manos prolijas en poco tiempo.</p>
+          </div>
+          <div class="card">
+            <h3>Soft gel</h3>
+            <p>Acabado natural, resistente y cómodo para el día a día.</p>
+          </div>
+          <div class="card">
+            <h3>Kapping</h3>
+            <p>Refuerzo perfecto para uñas frágiles, con larga duración.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="reservas">
+        <h2>Reservas</h2>
+        <p class="lead">Elegí el servicio, día y horario. Confirmamos tu turno por WhatsApp.</p>
+        <form class="booking-form" data-negocio="Studio Belén">
+          <div class="form-control">
+            <label for="nombre-belleza">Nombre</label>
+            <input id="nombre-belleza" name="nombre" type="text" placeholder="Tu nombre" />
+          </div>
+          <div class="form-control">
+            <label for="telefono-belleza">Teléfono</label>
+            <input id="telefono-belleza" name="telefono" type="text" placeholder="Ej: 388 555 0000" />
+          </div>
+          <div class="form-control">
+            <label for="fecha-belleza">Fecha</label>
+            <input id="fecha-belleza" name="fecha" type="date" />
+          </div>
+          <div class="form-control">
+            <label for="hora-belleza">Hora</label>
+            <input id="hora-belleza" name="hora" type="time" />
+          </div>
+          <div class="form-control">
+            <label for="servicio-belleza">Servicio</label>
+            <select id="servicio-belleza" name="servicio">
+              <option value="Manicura express">Manicura express</option>
+              <option value="Soft gel">Soft gel</option>
+              <option value="Kapping">Kapping</option>
+            </select>
+          </div>
+          <div class="form-control" style="grid-column: 1 / -1;">
+            <label for="mensaje-belleza">Mensaje</label>
+            <textarea id="mensaje-belleza" name="mensaje" placeholder="Ej: Quiero un diseño nude con detalles dorados"></textarea>
+          </div>
+          <div class="form-actions">
+            <button class="btn btn-primary" type="submit">Reservar turno</button>
+            <button class="btn btn-outline" type="button" onclick="abrirPago()">Pagar reserva ahora</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="section">
+        <h2>Lo que dicen las clientas</h2>
+        <div class="grid">
+          <div class="card">
+            <p>"Siempre salgo con las uñas perfectas y el diseño que tenía en mente. Belén es súper detallista."</p>
+          </div>
+          <div class="card">
+            <p>"El estudio es cómodo, limpio y se nota el cuidado en cada turno. Vale cada minuto."</p>
+          </div>
+        </div>
+      </section>
+
+      <footer class="footer">Si necesitás uñas listas para un evento o finde, reservá tu turno ahora. Los mejores horarios se ocupan primero.</footer>
+    </div>
+  </div>
+
+  <div class="payment-modal">
+    <div class="payment-modal-content">
+      <div class="spinner"></div>
+      <div class="success-icon" style="display:none;">✔</div>
+      <p class="payment-text">Procesando pago…</p>
+      <button class="btn btn-outline" type="button" onclick="cerrarPago()">Cerrar</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

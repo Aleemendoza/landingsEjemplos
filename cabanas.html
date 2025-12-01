@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cabañas Quebrada Suites | Demo Landing</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page">
+    <div class="container">
+      <header class="header">
+        <div class="logo">Quebrada Suites</div>
+        <div class="badge">Demo de Landing · ÉtherCode</div>
+      </header>
+
+      <section class="hero">
+        <div class="hero-text">
+          <h1>Descansá en la Quebrada, despertate entre cerros</h1>
+          <p>Cabañas equipadas, vista abierta y un entorno silencioso para desconectarte de la ciudad. Ideal para parejas, familias y grupos pequeños.</p>
+          <div class="btns">
+            <a class="btn btn-primary" href="#reservas">Consultar disponibilidad</a>
+            <a class="btn btn-outline" href="#galeria">Ver fotos</a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80" alt="Cabaña de montaña" />
+          <p>Vista a los cerros, espacio amplio y ambiente tranquilo.</p>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>Lo que incluyen las cabañas</h2>
+        <div class="grid">
+          <div class="card">
+            <h3>Totalmente equipadas</h3>
+            <p>Cocina, vajilla, ropa de cama y toallas listas para usar.</p>
+          </div>
+          <div class="card">
+            <h3>WiFi y cochera</h3>
+            <p>Conectividad cuando la necesitás y lugar para tu vehículo.</p>
+          </div>
+          <div class="card">
+            <h3>Pet friendly</h3>
+            <p>Podés venir con tu mascota, con reglas simples de convivencia.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="reservas">
+        <h2>Reservas</h2>
+        <p class="lead">Contanos cuándo querés venir y cuántas personas son. Te respondemos por WhatsApp con opciones y tarifas.</p>
+        <form class="booking-form" data-negocio="Cabañas Quebrada Suites">
+          <div class="form-control">
+            <label for="nombre-cabanas">Nombre</label>
+            <input id="nombre-cabanas" name="nombre" type="text" placeholder="Tu nombre" />
+          </div>
+          <div class="form-control">
+            <label for="telefono-cabanas">Teléfono</label>
+            <input id="telefono-cabanas" name="telefono" type="text" placeholder="Ej: 388 555 0000" />
+          </div>
+          <div class="form-control">
+            <label for="fecha-cabanas">Fecha</label>
+            <input id="fecha-cabanas" name="fecha" type="date" />
+          </div>
+          <div class="form-control">
+            <label for="hora-cabanas">Hora</label>
+            <input id="hora-cabanas" name="hora" type="time" />
+          </div>
+          <div class="form-control">
+            <label for="personas-cabanas">Cantidad de personas</label>
+            <select id="personas-cabanas" name="personas">
+              <option value="1">1</option>
+              <option value="2">2</option>
+              <option value="3">3</option>
+              <option value="4">4</option>
+              <option value="5">5</option>
+              <option value="6">6</option>
+            </select>
+          </div>
+          <div class="form-control" style="grid-column: 1 / -1;">
+            <label for="mensaje-cabanas">Mensaje</label>
+            <textarea id="mensaje-cabanas" name="mensaje" placeholder="Ej: Llegamos de noche, buscamos check-in flexible"></textarea>
+          </div>
+          <div class="form-actions">
+            <button class="btn btn-primary" type="submit">Solicitar reserva</button>
+            <button class="btn btn-outline" type="button" onclick="abrirPago()">Pagar reserva ahora</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="section" id="galeria">
+        <h2>Un vistazo al lugar</h2>
+        <div class="grid">
+          <div class="card">
+            <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=80" alt="Habitación con vista" />
+            <p>Habitación con cama matrimonial y vista a los cerros.</p>
+          </div>
+          <div class="card">
+            <img src="https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=900&q=80" alt="Living amplio" />
+            <p>Living amplio para descansar después de recorrer la zona.</p>
+          </div>
+          <div class="card">
+            <img src="https://images.unsplash.com/photo-1475856033578-76b4f9bb5111?auto=format&fit=crop&w=900&q=80" alt="Galería exterior" />
+            <p>Galería exterior para disfrutar del atardecer en silencio.</p>
+          </div>
+        </div>
+      </section>
+
+      <footer class="footer">Si ya tenés fechas en mente, escribí por WhatsApp y confirmá tu estadía antes de que se complete la reserva.</footer>
+    </div>
+  </div>
+
+  <div class="payment-modal">
+    <div class="payment-modal-content">
+      <div class="spinner"></div>
+      <div class="success-icon" style="display:none;">✔</div>
+      <p class="payment-text">Procesando pago…</p>
+      <button class="btn btn-outline" type="button" onclick="cerrarPago()">Cerrar</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
